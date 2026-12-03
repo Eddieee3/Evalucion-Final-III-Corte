@@ -1,0 +1,153 @@
+/* =============================================================
+   Tema "Grafito": gris carbón semi oscuro con acento verde azulado
+   ============================================================= */
+
+.raiz {
+    -fx-background-color: #1b1e23;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+    -fx-font-size: 13px;
+}
+
+/* ---------- Encabezado ---------- */
+.encabezado {
+    -fx-background-color: linear-gradient(to bottom, #22262c, #1b1e23);
+    -fx-border-color: transparent transparent #2a2f36 transparent;
+}
+
+.eyebrow {
+    -fx-text-fill: #38b2ac;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.titulo {
+    -fx-text-fill: #eef0f2;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.ayuda {
+    -fx-text-fill: #8b949e;
+    -fx-font-size: 12px;
+}
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+    -fx-background-color: #23272e;
+    -fx-background-radius: 10;
+    -fx-border-color: #2f353d;
+    -fx-border-radius: 10;
+    -fx-padding: 16 18 18 18;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 14, 0, 0, 4);
+}
+
+.subtitulo {
+    -fx-text-fill: #e7e9ec;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.badge {
+    -fx-background-color: rgba(56, 178, 172, 0.15);
+    -fx-background-radius: 6;
+    -fx-text-fill: #4fd1c5;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 7 2 7;
+}
+
+.etiqueta {
+    -fx-text-fill: #c9ced4;
+}
+
+/* ---------- Campo de texto ---------- */
+.campo {
+    -fx-background-color: #1b1e23;
+    -fx-background-radius: 6;
+    -fx-border-color: #3a414b;
+    -fx-border-radius: 6;
+    -fx-text-fill: #eef0f2;
+    -fx-prompt-text-fill: #5c6570;
+    -fx-highlight-fill: #2c9a94;
+    -fx-padding: 7 10 7 10;
+}
+
+.campo:focused {
+    -fx-border-color: #38b2ac;
+}
+
+/* ---------- Botones ---------- */
+.boton-principal {
+    -fx-background-color: #38b2ac;
+    -fx-background-radius: 7;
+    -fx-text-fill: #0d1f1e;
+    -fx-font-weight: bold;
+    -fx-padding: 9 14 9 14;
+    -fx-cursor: hand;
+}
+
+.boton-principal:hover {
+    -fx-background-color: #4fd1c5;
+}
+
+.boton-principal:pressed {
+    -fx-background-color: #2c9a94;
+}
+
+.boton-principal:disabled {
+    -fx-opacity: 0.45;
+}
+
+/* ---------- Barra de estado ---------- */
+.barra-estado {
+    -fx-background-color: #16191d;
+    -fx-border-color: #2a2f36 transparent transparent transparent;
+}
+
+.estado {
+    -fx-text-fill: #8b949e;
+    -fx-font-size: 12px;
+}
+
+.indicador {
+    -fx-progress-color: #38b2ac;
+}
+
+/* ---------- Alerts (mismo tema) ---------- */
+.dialog-pane {
+    -fx-background-color: #23272e;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+}
+
+.dialog-pane > .header-panel {
+    -fx-background-color: #1b1e23;
+    -fx-border-color: transparent transparent #2f353d transparent;
+}
+
+.dialog-pane > .header-panel .label {
+    -fx-text-fill: #eef0f2;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.dialog-pane > .content.label {
+    -fx-text-fill: #c9ced4;
+    -fx-padding: 14 16 10 16;
+}
+
+.dialog-pane > .button-bar > .container {
+    -fx-background-color: #23272e;
+}
+
+.dialog-pane .button {
+    -fx-background-color: #38b2ac;
+    -fx-background-radius: 6;
+    -fx-text-fill: #0d1f1e;
+    -fx-font-weight: bold;
+    -fx-padding: 6 18 6 18;
+    -fx-cursor: hand;
+}
+
+.dialog-pane .button:hover {
+    -fx-background-color: #4fd1c5;
+}

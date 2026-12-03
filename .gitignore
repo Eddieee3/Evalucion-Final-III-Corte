@@ -1,0 +1,13 @@
+# Credenciales locales: NUNCA subir al repositorio
+db.properties
+
+# Maven / IntelliJ
+target/
+.idea/
+*.iml
+out/
+
+# Reportes generados (excepto las evidencias de entrega)
+*.pdf
+!evidencias/*.pdf
+*.jasper

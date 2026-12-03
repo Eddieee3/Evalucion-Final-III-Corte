@@ -1,0 +1,8 @@
+# Copiar este archivo como "db.properties" (en la raíz del proyecto) y
+# completar los datos. db.properties está en .gitignore.
+#
+# También se pueden usar variables de entorno, que tienen prioridad:
+#   DB_URL, DB_USER, DB_PASSWORD
+db.url=jdbc:postgresql://localhost:5432/bdservicio_tecnico
+db.user=postgres
+db.password=CAMBIAR

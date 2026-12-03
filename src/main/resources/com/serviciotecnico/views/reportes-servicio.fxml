@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.serviciotecnico.controllers.ReportesServicioController"
+      styleClass="raiz" prefWidth="480"
+      stylesheets="@estilos.css">
+
+    <!-- Encabezado -->
+    <VBox styleClass="encabezado" spacing="4">
+        <padding>
+            <Insets top="24" right="28" bottom="18" left="28"/>
+        </padding>
+        <Label text="SERVICIO TÉCNICO · ADMINISTRACIÓN" styleClass="eyebrow"/>
+        <Label text="Reportes de servicio técnico" styleClass="titulo"/>
+        <Label text="Genere los reportes de órdenes de servicio en PDF." styleClass="ayuda"/>
+    </VBox>
+
+    <!-- Contenido -->
+    <VBox spacing="14">
+        <padding>
+            <Insets top="20" right="28" bottom="22" left="28"/>
+        </padding>
+
+        <!-- Reporte 1 -->
+        <VBox styleClass="tarjeta" spacing="10">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="01" styleClass="badge"/>
+                <Label text="Reporte general de órdenes de servicio" styleClass="subtitulo"/>
+            </HBox>
+            <Label text="Todas las órdenes registradas, con la cantidad total y la suma de sus costos."
+                   styleClass="ayuda" wrapText="true"/>
+            <Button fx:id="btnReporteGeneral" text="Generar reporte general"
+                    onAction="#onGenerarReporteGeneral" styleClass="boton-principal" maxWidth="Infinity"/>
+        </VBox>
+
+        <!-- Reporte 2 -->
+        <VBox styleClass="tarjeta" spacing="10">
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="02" styleClass="badge"/>
+                <Label text="Reporte de órdenes de servicio por cliente" styleClass="subtitulo"/>
+            </HBox>
+            <HBox spacing="12" alignment="CENTER_LEFT">
+                <Label text="ID del cliente" labelFor="$txtIdCliente" styleClass="etiqueta" minWidth="90"/>
+                <TextField fx:id="txtIdCliente" promptText="Ej. 1" styleClass="campo" HBox.hgrow="ALWAYS"
+                           onAction="#onGenerarReportePorCliente"/>
+            </HBox>
+            <Button fx:id="btnReporteCliente" text="Generar reporte por cliente"
+                    onAction="#onGenerarReportePorCliente" styleClass="boton-principal" maxWidth="Infinity"/>
+        </VBox>
+    </VBox>
+
+    <!-- Barra de estado -->
+    <HBox styleClass="barra-estado" spacing="8" alignment="CENTER_LEFT">
+        <padding>
+            <Insets top="9" right="28" bottom="9" left="28"/>
+        </padding>
+        <ProgressIndicator fx:id="indicador" styleClass="indicador" visible="false" prefWidth="16" prefHeight="16"/>
+        <Label fx:id="lblEstado" text="Listo." styleClass="estado" wrapText="true"/>
+    </HBox>
+</VBox>
